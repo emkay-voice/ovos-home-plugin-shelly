@@ -47,4 +47,4 @@ Against Gen2 devices' status and configuration in the tests – not yet against 
 
 ## License
 
-Apache-2.0
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
