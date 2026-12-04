@@ -28,6 +28,7 @@ Homepage = "https://github.com/emkay-voice/ovos-home-plugin-shelly"
 Issues = "https://github.com/emkay-voice/ovos-home-plugin-shelly/issues"
 Contract = "https://github.com/emkay-voice/ovos-PHAL-plugin-home/blob/main/SPEC.md"
 Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-home-plugin-shelly/main/icon.png"
 
 [project.entry-points."opm.home"]
 shelly = "ovos_home_plugin_shelly:ShellyBrand"

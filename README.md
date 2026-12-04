@@ -1,4 +1,4 @@
-# ovos-home-plugin-shelly
+# <img src='icon.png' card_color='#4B9FE1' width='50' height='50' style='vertical-align:bottom'/> ovos-home-plugin-shelly
 
 [Shelly](https://www.shelly.com) devices as one brand of the one home for OpenVoiceOS, [ovos-PHAL-plugin-home](https://github.com/emkay-voice/ovos-PHAL-plugin-home): relays, plugs, dimmers, covers and sensors – the ones that sit behind the switches you already have.
 
@@ -48,3 +48,5 @@ Against Gen2 devices' status and configuration in the tests – not yet against 
 ## License
 
 Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
+
+The Shelly logo is a trademark of Shelly Group. It is shown only to say what this plugin works with, taken from [Home Assistant's brands](https://github.com/home-assistant/brands); this plugin is not made or endorsed by them.
