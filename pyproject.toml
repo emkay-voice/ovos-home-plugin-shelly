@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-home-plugin-shelly"
-version = "0.1.0"
+version = "0.1.1"
 description = "Shelly as a brand of ovos-PHAL-plugin-home: Shelly relays, plugs, dimmers, covers and sensors in the one home, over their own local API - found on the network, no cloud, all in the house. Made for Emkay."
 readme = "README.md"
 license = {text = "Apache-2.0"}

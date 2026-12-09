@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#4B9FE1' width='50' height='50' style='vertical-align:bottom'/> ovos-home-plugin-shelly
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-home-plugin-shelly/main/icon.png' card_color='#4B9FE1' width='50' height='50' style='vertical-align:bottom'/> ovos-home-plugin-shelly
 
 [Shelly](https://www.shelly.com) devices as one brand of the one home for OpenVoiceOS, [ovos-PHAL-plugin-home](https://github.com/emkay-voice/ovos-PHAL-plugin-home): relays, plugs, dimmers, covers and sensors – the ones that sit behind the switches you already have.
 
